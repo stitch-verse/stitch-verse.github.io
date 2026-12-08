@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Headway backup</title>
+<!-- The backup's home page, for Google's sign-in screen (deploy/BACKUP.md, part 1, step 7). It goes on the owner's
+     own free GitHub Pages site, so it's public: only what the backup really does, and nothing personal. -->
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 38em; margin: 0 auto;
+         padding: 2.5em 1.25em; }
+  h1 { font-size: 1.7em; line-height: 1.2; margin: 0 0 .25em; }
+  .sub { margin-top: 0; opacity: .75; }
+</style>
+</head>
+<body>
+<h1>Headway backup</h1>
+<p class="sub">A personal backup tool for one household's home server.</p>
+
+<p>Every night, Headway backup copies the home server's backups into the household's own Google Drive, checks that
+every file arrived intact, and removes old backups that it made itself. Once a week it downloads a backup again, to
+check that it can still be restored.</p>
+
+<p>Every file is encrypted at home before it's uploaded, so Google Drive only ever holds scrambled files. In Google
+Drive, the tool can see only the files it created itself.</p>
+
+<p>Its owner is its only user. It isn't offered to anyone else.</p>
+
+<p><a href="privacy.html">Privacy policy</a></p>
+</body>
+</html>

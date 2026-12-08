@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Headway backup</title>
+<!-- The backup's privacy policy, for Google's sign-in screen (deploy/BACKUP.md, part 1, step 7). It goes on the owner's
+     own free GitHub Pages site, so it's public: only what the backup really does, and nothing personal. -->
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 38em; margin: 0 auto;
+         padding: 2.5em 1.25em; }
+  h1 { font-size: 1.7em; line-height: 1.2; margin: 0 0 .25em; }
+  h2 { font-size: 1.15em; margin: 1.6em 0 .3em; }
+  .sub { margin-top: 0; opacity: .75; }
+  ul { padding-left: 1.2em; }
+</style>
+</head>
+<body>
+<h1>Privacy policy</h1>
+<p class="sub">Headway backup · Last updated December 7, 2026</p>
+
+<p>Headway backup is a personal tool. Its owner uses it to back up their own home server to their own Google Drive.
+Its owner is its only user.</p>
+
+<h2>What it can see in your Google account</h2>
+<p>Only the files it created itself in your Google Drive. It asks Google for one permission, <code>drive.file</code>,
+so it can't see your other files, your email, your contacts, or anything else in your account.</p>
+
+<h2>What it does in your Google Drive</h2>
+<ul>
+  <li>Uploads backup files into a folder of its own, and checks that each file arrived intact.</li>
+  <li>Removes old backups that it made itself.</li>
+  <li>Once a week, downloads a backup again to check that it can still be restored.</li>
+</ul>
+
+<h2>How your data is protected</h2>
+<p>Every file is encrypted at home before it's uploaded, with passwords only the owner has, so Google Drive only ever
+holds scrambled files. The sign-in that Google gives the tool is kept only on the owner's home server.</p>
+
+<h2>Sharing</h2>
+<p>Nothing is shared with anyone, sold, or used for advertising. There's no company or outside server in between: the
+tool runs on the owner's home server and connects only to Google Drive and Google's sign-in.</p>
+
+<h2>Stopping it</h2>
+<p>You can remove its access at any time in your Google Account, under your connections to third-party apps and
+services. The backup files stay in your Google Drive until you delete them.</p>
+
+<p><a href="./">Headway backup home page</a></p>
+</body>
+</html>
